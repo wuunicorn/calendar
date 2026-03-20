@@ -1,0 +1,2938 @@
+BEGIN:VCALENDAR
+PRODID:-//Codex//ZuoSiXiuYi Calendar//CN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:做四休一全年日历
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7841e8f1f94a8801a71293c9ab125ff5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+SUMMARY:高能日 冬至·三候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:69e667f25e5a5d25282e4670c95cf460@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260102
+DTEND;VALUE=DATE:20260103
+SUMMARY:高能日 冬至·三候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:dadb12f698fcbbc722036d44931bdb72@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:收敛日 冬至·三候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:feb091e7d2f9419cce14805b19359fae@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:沐浴日 冬至·三候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:bfd682120398d8aa019536a9029e1b05@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:高能日 小寒·初候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:c333ac92deda8e804e3dd09a1e3319cd@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:高能日 小寒·初候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:c8f2e590f64674186b396227e2a0cb30@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260107
+DTEND;VALUE=DATE:20260108
+SUMMARY:高能日 小寒·初候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:4c2552a97d2fb361a285f9928babaeb5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260108
+DTEND;VALUE=DATE:20260109
+SUMMARY:收敛日 小寒·初候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:6549545f4c05f90891c86eb745b47569@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:沐浴日 小寒·初候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:06c74664027780962f02c9825e9cf9c2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:高能日 小寒·二候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:a7e98f6a4156ce69f60236c28b53b985@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:高能日 小寒·二候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:4c77bd4e0a33ca5af14a261f0e2b1170@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:高能日 小寒·二候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:c123d140eee4897f134a8e4aedc5d92b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260113
+DTEND;VALUE=DATE:20260114
+SUMMARY:收敛日 小寒·二候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:74a49dd94790722d769209a952ba1457@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:沐浴日 小寒·二候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:937cddbe5b971c2cef05ca992f0c7100@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:高能日 小寒·三候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:63161f0b79d231293e512d48f9ca59b3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260116
+DTEND;VALUE=DATE:20260117
+SUMMARY:高能日 小寒·三候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:d344091c226233daa30d44c6e4b16ae8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:高能日 小寒·三候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:a7071095a550f351426feaa14108bb98@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:收敛日 小寒·三候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:0874dcec95237ca33dbec41c5b81d6d2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:沐浴日 小寒·三候
+DESCRIPTION:节气: 小寒 -> 大寒，小寒·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:e2d284413e4aad416b134876f011c565@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:高能日 大寒·初候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc88c622487c756ed8f4ea1449c7ac0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260122
+SUMMARY:高能日 大寒·初候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:d39fc8e8f642ef3281fa28f29a14b1ea@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260123
+SUMMARY:高能日 大寒·初候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:458b04dce374e3eb54bc958b956dd0ca@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260123
+DTEND;VALUE=DATE:20260124
+SUMMARY:收敛日 大寒·初候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:d660daccec5be79b194500ecefbb92b8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:沐浴日 大寒·初候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:f6d51ce0abcda7e356d3beb81f8d4e75@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:高能日 大寒·二候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:cfe9282881eaf2ef399eadb7bb2a7cb9@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:高能日 大寒·二候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:8405781f90889e6dbc3460add1a13ff1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:高能日 大寒·二候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:4b049ada400ca2f5c672654cee43ab63@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:收敛日 大寒·二候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:67d7cde5aaf8107e3dddb664153f5ce1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260129
+DTEND;VALUE=DATE:20260130
+SUMMARY:沐浴日 大寒·二候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:042bdb2a65606b4a18cd13e64df1c72d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260130
+DTEND;VALUE=DATE:20260131
+SUMMARY:高能日 大寒·三候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:4f58dd8c5c3f23f195d2244d8cf5f836@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:高能日 大寒·三候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:587768f6a5f2226e785c8457cb023722@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:高能日 大寒·三候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:26738a664b5eea5a7984a6a88481833f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260202
+DTEND;VALUE=DATE:20260203
+SUMMARY:收敛日 大寒·三候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:2502fb52c7cad16310ae9cb847bfbb12@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:沐浴日 大寒·三候
+DESCRIPTION:节气: 大寒 -> 立春，大寒·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:38754702cec4fea2faafb8d6aa27f58f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:高能日 立春·初候
+DESCRIPTION:节气: 立春 -> 雨水，立春·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:3c0b970b6a29ff55c6634548f95fcce1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:高能日 立春·初候
+DESCRIPTION:节气: 立春 -> 雨水，立春·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:13d3e1b759be52c678884d4e176d931e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:高能日 立春·初候
+DESCRIPTION:节气: 立春 -> 雨水，立春·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:014cf6093157eec58d00ab0b41fb1d4e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:收敛日 立春·初候
+DESCRIPTION:节气: 立春 -> 雨水，立春·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:66471c2d3fb2e25b427e05469603b141@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+SUMMARY:沐浴日 立春·初候
+DESCRIPTION:节气: 立春 -> 雨水，立春·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:83bdebb92d2120af1352f2bdad6300d3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260209
+DTEND;VALUE=DATE:20260210
+SUMMARY:高能日 立春·二候
+DESCRIPTION:节气: 立春 -> 雨水，立春·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:7d8f25fead21ea1000412d746b7db6ea@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260210
+DTEND;VALUE=DATE:20260211
+SUMMARY:高能日 立春·二候
+DESCRIPTION:节气: 立春 -> 雨水，立春·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:f21f95dde971e87a0ffaffa70fdc8e8b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260211
+DTEND;VALUE=DATE:20260212
+SUMMARY:高能日 立春·二候
+DESCRIPTION:节气: 立春 -> 雨水，立春·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:8666a3840791fa3e27fce45f70cb5022@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:收敛日 立春·二候
+DESCRIPTION:节气: 立春 -> 雨水，立春·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:6b07fd5d1852ac41ba0831f65e80e55c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:沐浴日 立春·二候
+DESCRIPTION:节气: 立春 -> 雨水，立春·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:2a45cffb07809e5ec633571e17fb6b2e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:高能日 立春·三候
+DESCRIPTION:节气: 立春 -> 雨水，立春·三候 第 1 天 / 共 4 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6d4686f95a3acb70720222e284b09a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:高能日 立春·三候
+DESCRIPTION:节气: 立春 -> 雨水，立春·三候 第 2 天 / 共 4 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:623f4e9d55b9acef831ac3561c57cbfe@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:高能日 立春·三候
+DESCRIPTION:节气: 立春 -> 雨水，立春·三候 第 3 天 / 共 4 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:c0fb408b6152c287bcc763eec97f6c1c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:沐浴日 立春·三候
+DESCRIPTION:节气: 立春 -> 雨水，立春·三候 第 4 天 / 共 4 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:984995b51eda2f07d13bb6136b0f6f14@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:高能日 雨水·初候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:f0437f89ecfab3e023755e8d93a1b819@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:高能日 雨水·初候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:b2cadaf07351de51d4b823e89502d7e8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:高能日 雨水·初候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:7d6fcf9051ff7823068607116df6b742@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260221
+DTEND;VALUE=DATE:20260222
+SUMMARY:收敛日 雨水·初候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:a5f3871e6bd0bf243bba84555d7556f7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:沐浴日 雨水·初候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:24878e13312a4e92de733ffb20c9647f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260223
+DTEND;VALUE=DATE:20260224
+SUMMARY:高能日 雨水·二候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:a2cfb0a206f71d1859df89d799cbe44f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:高能日 雨水·二候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:7041d89451a31fbeed370be44dd8d42a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:高能日 雨水·二候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:879a3dece0f8790a1d3b24e19fea2b0a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:收敛日 雨水·二候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:b13b882434ff7b7dc715c9efb8e1d42e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:沐浴日 雨水·二候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:4ddaec98ccfccf6b2e1e4ce086c44e1a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:高能日 雨水·三候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a26ddcf188dfdd0852bdf43e74f6ad@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:高能日 雨水·三候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:81d6395976209f66807885cf44e0bdd4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260302
+DTEND;VALUE=DATE:20260303
+SUMMARY:高能日 雨水·三候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e7aa91b3f135a184d401afd910dac4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:收敛日 雨水·三候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:8ac83e6750fdf9591b895e706514ab84@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:沐浴日 雨水·三候
+DESCRIPTION:节气: 雨水 -> 惊蛰，雨水·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6ec12cbe5f1326873275e37ec2ee02@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:高能日 惊蛰·初候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8f3c6b6426c3e411f59dc0e8920e8c02@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:高能日 惊蛰·初候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:12d620e369f9a29de456d981bdfee473@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:高能日 惊蛰·初候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:1701440949e43843282b0f487ca226f4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:收敛日 惊蛰·初候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:ffee02ea59f13fc0af54156c144e89e1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:沐浴日 惊蛰·初候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:407cfb5f14f1fe9405cd91c8dcb9b84b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:高能日 惊蛰·二候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:9358e4f8bb81a687c413fea493fc130c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:高能日 惊蛰·二候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:e147b1885efe52283d030ac0162acbb6@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:高能日 惊蛰·二候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:d8786818d17248ac7ee2ddbf39c2c54d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:收敛日 惊蛰·二候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:e11bce743f3a31989b71e0ccea97327b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:沐浴日 惊蛰·二候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:4807fd14d5c5390f59351b2a1bbf819c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:高能日 惊蛰·三候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:7e66959d2a1fb56058e37c9f724d0ed5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:高能日 惊蛰·三候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:82494879923fdd401d18f6fc47a34514@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:高能日 惊蛰·三候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:def3d407d59dc1d436131fe591380501@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:收敛日 惊蛰·三候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:00fdc5f8234d3cc2512a464955c8e98a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:沐浴日 惊蛰·三候
+DESCRIPTION:节气: 惊蛰 -> 春分，惊蛰·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:919f8fa2f1569b9740ae105e96b254be@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:高能日 春分·初候
+DESCRIPTION:节气: 春分 -> 清明，春分·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e9e2016c290290b5568124fc6188a2b4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:高能日 春分·初候
+DESCRIPTION:节气: 春分 -> 清明，春分·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:e1059d3ff4e60ffe4826f59640d7abba@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:高能日 春分·初候
+DESCRIPTION:节气: 春分 -> 清明，春分·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:86611985562d0801da8bac2da9d37537@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:收敛日 春分·初候
+DESCRIPTION:节气: 春分 -> 清明，春分·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:4f521db7f4c6d8119e3d45b4dcafc0d9@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:沐浴日 春分·初候
+DESCRIPTION:节气: 春分 -> 清明，春分·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:ed63da87b6dcf7e2f85926ccc867bd00@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:高能日 春分·二候
+DESCRIPTION:节气: 春分 -> 清明，春分·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e14d39c9a47b873e678bc1abba6cc5c8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:高能日 春分·二候
+DESCRIPTION:节气: 春分 -> 清明，春分·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d28113ad7fa4ffbbf68e91eded4585@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:高能日 春分·二候
+DESCRIPTION:节气: 春分 -> 清明，春分·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:d643a7c4320bce43300ff22919aa3855@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:收敛日 春分·二候
+DESCRIPTION:节气: 春分 -> 清明，春分·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:1b6656f567b6459c1648cb2bf41d5f30@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:沐浴日 春分·二候
+DESCRIPTION:节气: 春分 -> 清明，春分·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:f5945b2bd4bdf15e8bd657c855a7df97@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:高能日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:81526965c6c2594408ec8914aaa8f5a2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20260401
+SUMMARY:高能日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:9ccc028b76b6e067117026cf2f699969@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:高能日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:5e96916983f1349ec09e4fe065d3b808@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:收敛日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:efef2179f4c16d285ade3c0d3d66531a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:沐浴日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:ceab3a5610771a855141f2eedc6059fb@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:沐浴日 春分·三候
+DESCRIPTION:节气: 春分 -> 清明，春分·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:6ecbd39c28a01dc994e879bcd752d7cf@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:高能日 清明·初候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:77813167fd52245e63bb7c880e0f11ad@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+SUMMARY:高能日 清明·初候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:bdeb2148aa4795af735c878f0217c587@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:高能日 清明·初候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:e47b2628902f0cff6c30ae41409a377c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:收敛日 清明·初候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:216b0003622afdd43667b14d3ab3f4f3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:沐浴日 清明·初候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:5f05d78dab506adaeea710516c6cf322@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:高能日 清明·二候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:57fa36ea56889d2f078357f7f7c87cfb@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:高能日 清明·二候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:bf2d0233ba26be6b0738f30392a228ee@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:高能日 清明·二候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff5166f3d54f84ad337f099a56e1730@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:收敛日 清明·二候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:a8b1f3279abad5ec1eb1cbff650e2926@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:沐浴日 清明·二候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:bd6968768270a4eab0054dd076e1f55e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:高能日 清明·三候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8dd0df688aaffc75a2a558d7249033a0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:高能日 清明·三候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb51be6c592f240e98f07e4207a1b6e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:高能日 清明·三候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:038f676333c6273f3dd43e84e6d213b4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:收敛日 清明·三候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:f4c897736ac61c558d3809a9722aa363@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:沐浴日 清明·三候
+DESCRIPTION:节气: 清明 -> 谷雨，清明·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:2bdc4af74a829e71eb03f642b1efc425@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:高能日 谷雨·初候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e94ff1a26644a40e320a440597d4522d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:高能日 谷雨·初候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:ba8dec05ac5e42c5e4a4ce65e97fea37@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:高能日 谷雨·初候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:dd73c30241a132f82899e01e02e57a83@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:收敛日 谷雨·初候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:f4852e305dd9d5b9104233b7aef81740@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:沐浴日 谷雨·初候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:05c49c98e4345e7482db234d4dc5d945@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:高能日 谷雨·二候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:86eb23480152f7d9fa8dd9a731d29bb1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:高能日 谷雨·二候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:9e1497ea4f36f0cf3d14672589314d15@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260427
+DTEND;VALUE=DATE:20260428
+SUMMARY:高能日 谷雨·二候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:63deb209c78d624d81563d84b36c8d51@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:收敛日 谷雨·二候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:70e376948eb72241e67335b454789b39@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:沐浴日 谷雨·二候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:512e8448fd8e25e8a5fe839c4d6aeb6a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:高能日 谷雨·三候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:046fa5a219ec8df4306fe845dfec2528@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:高能日 谷雨·三候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:43475d4931613ff913de9bce1a1acdb8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:高能日 谷雨·三候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3c94b3f54969b9490c79f8a8f580aa@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:收敛日 谷雨·三候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:a408db8439056923dada7954e5685c43@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+SUMMARY:沐浴日 谷雨·三候
+DESCRIPTION:节气: 谷雨 -> 立夏，谷雨·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:08c280a278b463be07f70a022a1e540d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:高能日 立夏·初候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:ef08f260568379d4bf0a01f2cdc19111@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:高能日 立夏·初候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:7ce537700102fc8d08a9295310e98bec@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:高能日 立夏·初候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:c700e1536c79bc944a8ce5a59685aa8b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:收敛日 立夏·初候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:40dc075f5d6d977e5b6d663007262ae3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:沐浴日 立夏·初候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:fd1460fe09eae3e4ddb978adf8dfd06e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:高能日 立夏·二候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:0a5304b93e36b11c3daccf20a35b214a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:高能日 立夏·二候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:8dcd56a7025819dce6780dbc0a9ec25a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260513
+SUMMARY:高能日 立夏·二候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:665b03d65e4ed90dc9faf94e0f97a150@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:收敛日 立夏·二候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:0c27486aa551c5969cd2e80bfe443927@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:沐浴日 立夏·二候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:a501aa45bd16b0e485b04befd13b817d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:高能日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb4fc91805c6f5546cc1b3295829472@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:高能日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:104c7fa342becebb386797190273eb8a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:高能日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:0fe61c1f7d42bd65521248abb0ac6628@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:收敛日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:7da72a6ca765d8324c99871535f01bd5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:沐浴日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:62dda7d669855750f1898791734366b3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:沐浴日 立夏·三候
+DESCRIPTION:节气: 立夏 -> 小满，立夏·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:14ee9d492ed81253257c1cf351ae8cd8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:高能日 小满·初候
+DESCRIPTION:节气: 小满 -> 芒种，小满·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:88480220050aace287dca254b4500179@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:高能日 小满·初候
+DESCRIPTION:节气: 小满 -> 芒种，小满·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:2972d130b4c645d09ad6dd7af777a32f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:高能日 小满·初候
+DESCRIPTION:节气: 小满 -> 芒种，小满·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:7eb3fe772d9bf67ffb184a3ca4a19267@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:收敛日 小满·初候
+DESCRIPTION:节气: 小满 -> 芒种，小满·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:641d3f593ef88b1d4a50badc07a490db@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260525
+DTEND;VALUE=DATE:20260526
+SUMMARY:沐浴日 小满·初候
+DESCRIPTION:节气: 小满 -> 芒种，小满·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:0daf4143cd8efcb00940291a9d826058@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260526
+DTEND;VALUE=DATE:20260527
+SUMMARY:高能日 小满·二候
+DESCRIPTION:节气: 小满 -> 芒种，小满·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:7318ba73a0b46dba101972dbe41ef830@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:高能日 小满·二候
+DESCRIPTION:节气: 小满 -> 芒种，小满·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:598b685b4d6c389c52ace6302ab5f61e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:高能日 小满·二候
+DESCRIPTION:节气: 小满 -> 芒种，小满·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:4742bcbdfc4d604db9129d385315aea8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:收敛日 小满·二候
+DESCRIPTION:节气: 小满 -> 芒种，小满·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:ca861972643c5aa574437c6e032ebe20@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:沐浴日 小满·二候
+DESCRIPTION:节气: 小满 -> 芒种，小满·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:aea69ee507cec315419dfdda350d6458@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+SUMMARY:高能日 小满·三候
+DESCRIPTION:节气: 小满 -> 芒种，小满·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:0a4056b89a41e2fc6b209444e27ae5e4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260601
+DTEND;VALUE=DATE:20260602
+SUMMARY:高能日 小满·三候
+DESCRIPTION:节气: 小满 -> 芒种，小满·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb60036eede00e0a1940f9b5d6e2131@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:高能日 小满·三候
+DESCRIPTION:节气: 小满 -> 芒种，小满·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:cf562747495c1fbd66cc3d8da1c8de23@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260603
+DTEND;VALUE=DATE:20260604
+SUMMARY:收敛日 小满·三候
+DESCRIPTION:节气: 小满 -> 芒种，小满·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:f88d2a1d2b0dc8a5add8212e2bdd36b0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:沐浴日 小满·三候
+DESCRIPTION:节气: 小满 -> 芒种，小满·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:1e3ef5a66e60ab3139d05b34c1fcb4bd@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:高能日 芒种·初候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e16f1b8b38c720fb8675e89b834a9000@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260606
+DTEND;VALUE=DATE:20260607
+SUMMARY:高能日 芒种·初候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:5e93c63a97a1107e8662835101357dc5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:高能日 芒种·初候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:a8ceb8ed9f1bb3568eaddc6609380796@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260608
+DTEND;VALUE=DATE:20260609
+SUMMARY:收敛日 芒种·初候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:7d680e20d47c80963d0f3abf3937d975@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20260610
+SUMMARY:沐浴日 芒种·初候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a7928f109fc975b7d941da4766e8ee@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:高能日 芒种·二候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:902125ab89bbd818fc04e46330bfcf7d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260612
+SUMMARY:高能日 芒种·二候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:52507fa1611ffbdbe7fa86f41636a613@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:高能日 芒种·二候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:dab0cd2d1a0236aebc0ce6c9ab6dd978@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:收敛日 芒种·二候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:25ff2254ca0e4ac2c0104be7511dac7b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:沐浴日 芒种·二候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:c2cd8814d9503760e67760a18d48f658@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:高能日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8d24de8fb38e5fa77fb1ded75f7cbd03@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260616
+DTEND;VALUE=DATE:20260617
+SUMMARY:高能日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:3e05f66a528ddc73c46d40f7fe8b2351@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:高能日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:3e7f64bc40bbd0ada0647a923e8f2947@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:收敛日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:11be300082cca7910a57bf542ef942e2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:沐浴日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:05e8e1dcf5946c202e33ae72a2e14941@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:沐浴日 芒种·三候
+DESCRIPTION:节气: 芒种 -> 夏至，芒种·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:baad49b0a12e597845ff85b31fd616cd@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:高能日 夏至·初候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:30ab59bfdef51be679c6ea3ffc63a9ed@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:高能日 夏至·初候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:a68de3fbd9626df364dbad80fcc8ff0e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:高能日 夏至·初候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:20d37ccb6fbb9aee4e7027ee9624143f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:收敛日 夏至·初候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:20f7b16219ce9b6e2eacc66c9456933c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:沐浴日 夏至·初候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:6d0dd7a0f4649d721dbe92b04f63c38c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:高能日 夏至·二候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:75e5bf2b1685364775b17a8ba3990a53@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:高能日 夏至·二候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:de2d1677af6c490b1e2b890417aec621@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:高能日 夏至·二候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:f9a339a3eaf0352f23da96bdd43b7124@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+SUMMARY:收敛日 夏至·二候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:c39aec941fb85f7fea039b7ad281f081@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:沐浴日 夏至·二候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:327074e817024c0414669576df207b08@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:高能日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:600fdc0ed348eb45bc69de9f8fb890e6@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:高能日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:c7709b7c62629aa6583c03ade2f9c4b4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:高能日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:8300220b7a1e37b020e78d19845b87da@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:收敛日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:c36c0388f380808de35a969bc8b6490c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:沐浴日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:45283116cf1949734907ab32fea859ab@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:沐浴日 夏至·三候
+DESCRIPTION:节气: 夏至 -> 小暑，夏至·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:54ab6bb85365a8ebc9cb084fce21ff33@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:高能日 小暑·初候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:b7cef29547a543b7c2c632e03a260df6@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:高能日 小暑·初候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:6c1efb7323da0005ed6fdb4f5655df06@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:高能日 小暑·初候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:dfca49568e2d99feb5f5397c4f88d02b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:收敛日 小暑·初候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:6dd832fa6a9c9cf4426fa525b6869446@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:沐浴日 小暑·初候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:4805adbd5f0d4732922a8cef1f266f42@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:高能日 小暑·二候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:d164f52a88be83f7ac38479263a230a6@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:高能日 小暑·二候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:89aaad8d315667fe1c99520298641cd0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SUMMARY:高能日 小暑·二候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:6813737691d861d7132fedf0521c1c9a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:收敛日 小暑·二候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:ee4c378a81fe945db71bf27e70f21314@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:沐浴日 小暑·二候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f7e710c0980e5e6e9c7e80beb4b756@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:高能日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:9be327722a97cfbe731b74e0e044a7bd@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:高能日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:b16594941fe2ca6c46565efa64507bb0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:高能日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:b486f76cda704e86d4eca5b1bff3c807@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260720
+DTEND;VALUE=DATE:20260721
+SUMMARY:收敛日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:1810b7831eab67bfe0a26eaeedbea5bf@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:沐浴日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:8653bc2eb77b56d966dabe8d882fdb7a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:沐浴日 小暑·三候
+DESCRIPTION:节气: 小暑 -> 大暑，小暑·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:6b7425b568bca326f5f0557055f9df0d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:高能日 大暑·初候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8f678a7035a626a287f3fef42eb793c3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:高能日 大暑·初候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:a91158efc2f9bb1f523891e661ec66ed@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:高能日 大暑·初候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:58c52131c8ac95a07bc60f909da64ac7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:收敛日 大暑·初候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:d1135e1dfdb068a52feaf01256b87cf2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260727
+DTEND;VALUE=DATE:20260728
+SUMMARY:沐浴日 大暑·初候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:1d84c0d97ae0d8e8d629ded2eb7d4708@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260729
+SUMMARY:高能日 大暑·二候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:c3966c19e521e5da3b4c8475d351d4de@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:高能日 大暑·二候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff78644e38243b8b86717b14c33425@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:高能日 大暑·二候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c7431a9d61efcf88c3155724b31ac2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:收敛日 大暑·二候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:80729ed6646104d04c654446efed9f23@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:沐浴日 大暑·二候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:72c601d130fd6d16bf4148835a3b4515@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:高能日 大暑·三候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:28d71ade78a39e5a11c3e98674e49187@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:高能日 大暑·三候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:524f8074167df348625d4c59f8e5d109@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:高能日 大暑·三候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:f6c83d7acecd968cb56d0684397a6d51@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:收敛日 大暑·三候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:792abf5045285ce6f8c43b87e83c2f55@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:沐浴日 大暑·三候
+DESCRIPTION:节气: 大暑 -> 立秋，大暑·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:9fb26289540dd35b34f4d7a44f9a96bc@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:高能日 立秋·初候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:a71f8ba5892f87f66b88691b180c365a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:高能日 立秋·初候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:a19b2275078be139c03f8b30dd3afde1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:高能日 立秋·初候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:fa2bdc908408bec85f392a190ca1f13c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:收敛日 立秋·初候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:79740a240da24bd14c3dcc49e53b1e88@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260811
+DTEND;VALUE=DATE:20260812
+SUMMARY:沐浴日 立秋·初候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:cb7edb7bdaae8fea2076d989a8fbf68b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:高能日 立秋·二候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:d7008e8b293d88b363113349003af277@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:高能日 立秋·二候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:66463635bf83f8db84ea97a547e04ff1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:高能日 立秋·二候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:5e28711461dc888959cb4266ed0fd859@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:收敛日 立秋·二候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:f050c75650ad7c208ff00cb474a167f9@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:沐浴日 立秋·二候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:9ad079f8e3b1f81bebc3ab068c69ba9c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:高能日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:aca5940888310a53c7f39e8d6f0f64dc@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:高能日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:526579933a5b2a1b2bf8a89d89069da4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:高能日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:515cdb327bbb5a8fd0d57602d2f70e74@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:收敛日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:4c87b5642cb0ab2e05dcab901a54c367@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:沐浴日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:45e7ebf61042e764e6b8d588b012d3f5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:沐浴日 立秋·三候
+DESCRIPTION:节气: 立秋 -> 处暑，立秋·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:889104c6d066c6c6b5db0e156ce9c6a8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:高能日 处暑·初候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:16359c119531280d6f8763b0401a330a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:高能日 处暑·初候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:9f677b45a1694a668ee7e7e694c10132@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:高能日 处暑·初候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:734736cfb85d597e12be0feb44296f51@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:收敛日 处暑·初候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:be4ede3336c575fc821f2f741e07aad5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:沐浴日 处暑·初候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:0b8d773b681120d7be4fb7a9ce95aeb4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:高能日 处暑·二候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e18ea0e2a18c2d98e66ceec5e174f51a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:高能日 处暑·二候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:b87a98a77f17bbfe5728ae36c2fd2671@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:高能日 处暑·二候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4a8f474c215fa03e775ada6eb16499@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:收敛日 处暑·二候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:b9de6082066691df7bdb0711eb5e0943@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:沐浴日 处暑·二候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:7c939b76d057452fb95ae397850adcf4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:高能日 处暑·三候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:e52dfc471da2377ec63ff3c51cfea014@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:高能日 处暑·三候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:b247c2bc6e1bb4d2a9c89ea5c160823a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:高能日 处暑·三候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:713f7858bf5989e710cbf514973a4dee@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:收敛日 处暑·三候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe699c789d132d96205b1e72bb4a7a5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:沐浴日 处暑·三候
+DESCRIPTION:节气: 处暑 -> 白露，处暑·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:7df512ea73d1a71c7e09dd507fe5fcd1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:高能日 白露·初候
+DESCRIPTION:节气: 白露 -> 秋分，白露·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:44a7fe232d973a2dad62b18494239c86@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:高能日 白露·初候
+DESCRIPTION:节气: 白露 -> 秋分，白露·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:50ea0bb3152cca205c622c103226a871@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:高能日 白露·初候
+DESCRIPTION:节气: 白露 -> 秋分，白露·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:bf02d9f4014adb3a6ffb9c926c213019@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:收敛日 白露·初候
+DESCRIPTION:节气: 白露 -> 秋分，白露·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:f1917e18378bf3adb05499747ebe8733@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:沐浴日 白露·初候
+DESCRIPTION:节气: 白露 -> 秋分，白露·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:4b8fac04ce6463032db457dc031c430f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:高能日 白露·二候
+DESCRIPTION:节气: 白露 -> 秋分，白露·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:cd829992b370f8f37d2c2868fc102f54@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:高能日 白露·二候
+DESCRIPTION:节气: 白露 -> 秋分，白露·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:db23e5b57809dc4d655e46a822a279eb@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:高能日 白露·二候
+DESCRIPTION:节气: 白露 -> 秋分，白露·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:ad21550183ce974c3bac995222f29929@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:收敛日 白露·二候
+DESCRIPTION:节气: 白露 -> 秋分，白露·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:813854495bb6b3295c34c0a74f7cf0de@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:沐浴日 白露·二候
+DESCRIPTION:节气: 白露 -> 秋分，白露·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:554d70dfecae495f87758e318049ec53@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:高能日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 1 天 / 共 6 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:d8e838c616d625d164e20ae1f03062c4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:高能日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 2 天 / 共 6 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9d1c29990e21e9c625cf335b8d770e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:高能日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 3 天 / 共 6 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:eaabc0a0c78073a75ffb5646dce653f0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:收敛日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 4 天 / 共 6 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:95b6f84ef34ba760b9fbd460b90806b1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:沐浴日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 5 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:348cbedc0220d54e39dffd8c044d970f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:沐浴日 白露·三候
+DESCRIPTION:节气: 白露 -> 秋分，白露·三候 第 6 天 / 共 6 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:54e6b46919a6e158ad591827010fa3f7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:高能日 秋分·初候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:aafd025cbda36ddc7dc9361cf9abc101@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:高能日 秋分·初候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:396645151697b967a776ad9eea5e777d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:高能日 秋分·初候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:41a2aa8bce9115e824f831b883883c1b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:收敛日 秋分·初候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:1510397e0403a4e2d1429994ad890f26@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:沐浴日 秋分·初候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:b72c9f424abdcf29420c8b4cac28d942@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:高能日 秋分·二候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:5516518e03ed9a09c0c3660b086423e6@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:高能日 秋分·二候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:6e80726cb15b972667ee0c3c46c19f3b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:高能日 秋分·二候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:a032e2a6ded78b79d3218928193f9821@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:收敛日 秋分·二候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:01f65622296dcd511a310762ebafe810@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:沐浴日 秋分·二候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5b60166fed0c90bc50e3777ff91592@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:高能日 秋分·三候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:ed4a90a7c928fa27143735f088cc04b7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:高能日 秋分·三候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:a77d88b485716fc3f2704896511d5eed@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:高能日 秋分·三候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:60012599409a5d20df6393076c003dc5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:收敛日 秋分·三候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:84da9c18e6065ead960734f9d1bb991d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:沐浴日 秋分·三候
+DESCRIPTION:节气: 秋分 -> 寒露，秋分·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:03be20142806b746d8c734108cb28abb@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:高能日 寒露·初候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:c464c5a6468a68da928fa2a57e0d299b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:高能日 寒露·初候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:c48f5bef5786f1438b1c4066d0eda5e1@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:高能日 寒露·初候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:26ba56ea8b5f30ed38156bc0d7a6fbd0@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:收敛日 寒露·初候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:86030585352a914ee2da881769ab7998@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:沐浴日 寒露·初候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b4162b075b1137b398f20672dd3769@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:高能日 寒露·二候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:9166c3c392f15a597bd340adf633d1e4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:高能日 寒露·二候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:d734451f77c524fd24e4850433a117a8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:高能日 寒露·二候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:5f400f63b16c81a4da5e77220ecb41b4@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:收敛日 寒露·二候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:4440266f9958cc2958791c71d0ccd3f2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:沐浴日 寒露·二候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:7e7e614c3ec7c371876d508301637de3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:高能日 寒露·三候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5acfdfb839c12ce088c91a550f114f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:高能日 寒露·三候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:60abe193ac5610d33ad9c38f66940a3d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:高能日 寒露·三候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:6102acab29a099d303ae712407962c95@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:收敛日 寒露·三候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:43060c9debf989a9aec368b46434591e@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:沐浴日 寒露·三候
+DESCRIPTION:节气: 寒露 -> 霜降，寒露·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:579f09328af32c2acd088b74d24ee919@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:高能日 霜降·初候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:faaf6acc02516c649f92e85daf1580aa@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:高能日 霜降·初候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:c13d29be64cab71a5451141e755939a8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:高能日 霜降·初候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:980e6f4f361ebaa677196296a8aef838@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:收敛日 霜降·初候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:5bd695e4e6e70208cd03efb6e74bf600@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:沐浴日 霜降·初候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:2b603eac0124dc27cdce50921d0c6456@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:高能日 霜降·二候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:830559f8a1b3876d007fed72c0e5b9e7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:高能日 霜降·二候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:dfd5412691fa0f11d9282961930efc30@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:高能日 霜降·二候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:19ff50ee994f1368f174b4da65c3757f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:收敛日 霜降·二候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8d17fa7b5344c02c800daa55a97d61@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:沐浴日 霜降·二候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:35583d02267de0c590f76b10ccf75f8b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:高能日 霜降·三候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:2bf1b90a379ad1fe31ea50e1bcb50838@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:高能日 霜降·三候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:bc6e501eefcbb2c1d3b2a6442b45070b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:高能日 霜降·三候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:6b72e1fa922055cc1de1f0c3106bbb37@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:收敛日 霜降·三候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:06ce2d6c22284e172fdabcfc822bb3ad@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:沐浴日 霜降·三候
+DESCRIPTION:节气: 霜降 -> 立冬，霜降·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:a75ebbd4ad65fb557741902d1dd8b8b7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:高能日 立冬·初候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:bcebfe905018377cc3915f31d4d396ce@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:高能日 立冬·初候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:4288080881413d8e1660092bc3efd173@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:高能日 立冬·初候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:abbf41bb3bba84168470d7418636781c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:收敛日 立冬·初候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:dddcbeb7890e304c213c9ae537e9c909@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:沐浴日 立冬·初候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:7e15f2808de01dbeb90835146ba4627d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:高能日 立冬·二候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:1012503d4c81dc22ae95bdc5b232a86d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:高能日 立冬·二候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:ae1fc1ff2e30c5f29873da3dccf80064@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:高能日 立冬·二候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:9a52391a4634c6a8d51d0629143a301c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:收敛日 立冬·二候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:aac589050a2fe8f208bd5acc152f8d61@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:沐浴日 立冬·二候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:290b0fef3412d280a1a250092685ea4f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:高能日 立冬·三候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:392ea92ac59e89d46ae96a6d4d6d99d5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:高能日 立冬·三候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:8676954596a86a333265aad66754828a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:高能日 立冬·三候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf596d6d58547ce1aca95888dc5e877@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:收敛日 立冬·三候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:bf013c938980c47e7ec11531b28b9231@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:沐浴日 立冬·三候
+DESCRIPTION:节气: 立冬 -> 小雪，立冬·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:75ccf727d2c90af233aff7b5e79b31df@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:高能日 小雪·初候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb79ddc5273182a1a3692def0bb7fcf@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:高能日 小雪·初候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:5c5f9f656ffdc750574b4cfc837359e7@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:高能日 小雪·初候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:aae5278d340adbd3fb5d9cb676de6fbe@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:收敛日 小雪·初候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:720ca0571a7fb5a10aeec59dab064475@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:沐浴日 小雪·初候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:6236cd3fb2b39fbbe80c48ad17d545a2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:高能日 小雪·二候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f80d5a63b025bb698bd909542c0119@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:高能日 小雪·二候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:8f9d2fbd20c2dd1c352aa4afdc2b14ff@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:高能日 小雪·二候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:1a23dd56701699cfd3185806ade2e09c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:收敛日 小雪·二候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:b9020ad1a9bb516bfbb0af1b60032ec2@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:沐浴日 小雪·二候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:e55093983facf6a864029dc0895f636b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:高能日 小雪·三候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc32ed29a41fbdc30d4e1799f306c57@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:高能日 小雪·三候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:26f1ccbec7b99fd3c1606ec256da5ea5@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:高能日 小雪·三候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:0567491aa4a38af6019ebffb480a5d42@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:收敛日 小雪·三候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:482c80fc9e165b12c4ff6ee22289f964@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:沐浴日 小雪·三候
+DESCRIPTION:节气: 小雪 -> 大雪，小雪·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:303facf383b439c976f7b8cb59ff8b28@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:高能日 大雪·初候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e0123afbc7f09cb3fba68885f9909f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:高能日 大雪·初候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:badf699e1a8b30d8898550eb1aaa4fe8@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:高能日 大雪·初候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:ba498e0c51aef26c9ab20fa115039a7c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:收敛日 大雪·初候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ff573e0a8e1f7b8c9ba1f9df5fc8ad@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:沐浴日 大雪·初候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:2193d35745bb3f76ddac9adace2d7d7d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:高能日 大雪·二候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9876a916a8d256a4d8e6a799450b88@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:高能日 大雪·二候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:8047b174033d452245595eb74400eb04@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:高能日 大雪·二候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:e9cc4bd8f62c3ed6d5ffb25a605d98cd@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:收敛日 大雪·二候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:c22018d81da703133bb78232d6988d2f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:沐浴日 大雪·二候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:802c948d3ba4a76b4667868df5ecd7b3@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:高能日 大雪·三候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·三候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8a8d61d12920d06d8113d9728e5c49@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:高能日 大雪·三候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·三候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:25468b2b531271afcaa4b8ae0d6e6c6a@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:高能日 大雪·三候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·三候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:024d318330b8f49ffe5fffd851d8a908@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:收敛日 大雪·三候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·三候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:0c881d91c62d602be55a7eb77209716b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:沐浴日 大雪·三候
+DESCRIPTION:节气: 大雪 -> 冬至，大雪·三候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:9021df81ccbd6a8e406f97ba7ed2296c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:高能日 冬至·初候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·初候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:498fe2a771728fee7c98d07e13ff09fa@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:高能日 冬至·初候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·初候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:445d10fb735e6fc36aa36782d619958c@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:高能日 冬至·初候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·初候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:3299597b445ec3477fbf61c539734d9b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:收敛日 冬至·初候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·初候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:72541a637df66d73f9ce2d3f5c15d56f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:沐浴日 冬至·初候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·初候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+BEGIN:VEVENT
+UID:a2734568f09b6590eae0c0759426991f@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:高能日 冬至·二候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·二候 第 1 天 / 共 5 天\n\n今日状态: 高能\n建议: 专注推进最重要的硬任务，适合开工、攻坚、输出。
+END:VEVENT
+BEGIN:VEVENT
+UID:486599e15d2d5217a081efd232c7bb05@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:高能日 冬至·二候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·二候 第 2 天 / 共 5 天\n\n今日状态: 高能\n建议: 继续拉高产出密度，保持节奏，不轻易切换主题。
+END:VEVENT
+BEGIN:VEVENT
+UID:98aecb18b4b883f5cfb3c92ba721813b@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:高能日 冬至·二候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·二候 第 3 天 / 共 5 天\n\n今日状态: 高能\n建议: 完成本轮关键收口，把能交付的部分尽量交付出去。
+END:VEVENT
+BEGIN:VEVENT
+UID:7e4c5ed5e0030a89a04974e941a7de2d@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:收敛日 冬至·二候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·二候 第 4 天 / 共 5 天\n\n今日状态: 收敛\n建议: 总结、规划、沟通、校准，把分散事项重新收束。
+END:VEVENT
+BEGIN:VEVENT
+UID:6c28ed35c8e43e8a8d96f5bcb5a5af64@zuosixiuyi-calendar
+DTSTAMP:20260320T075110Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:沐浴日 冬至·二候
+DESCRIPTION:节气: 冬至 -> 小寒，冬至·二候 第 5 天 / 共 5 天\n\n今日状态: 沐浴\n建议: 休息、放空、恢复感受力，给下一轮留出余地。
+END:VEVENT
+END:VCALENDAR
